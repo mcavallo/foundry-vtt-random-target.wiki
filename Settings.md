@@ -30,3 +30,6 @@ Allows configuring if the pre-selected targets should persist and be automatical
 
 Allows configuring if the selection of the same target twice in a row should be prevented.
 
+### `Preferred target image`
+
+Allows specifying the preferred image to be displayed in the list of targets. This can be either the ****Token image**** or the ****Actor image****.
