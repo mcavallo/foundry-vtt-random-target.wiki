@@ -20,7 +20,7 @@ Disabling this option will keep the dialog open even after selecting a target.
 
 Allows configuring if a chat message should be posted when a random target is selected. The message will only be visible to all the GMs. Clicking the message will expand and display the list of candidates for the random selection.
 
-![chat-message](https://github.com/mcavallo/foundry-vtt-random-target/assets/697518/5af8005d-f8b8-4b19-8d20-03d40cddae08)
+![chat-message](https://github.com/user-attachments/assets/1ef0582e-3bee-4d50-b2a1-581e78a7721b)
 
 ### `Show chat message to players`
 
