@@ -12,6 +12,10 @@ Allows configuring the available target categories based on the system's actor `
 
 ![categories](https://github.com/mcavallo/foundry-vtt-random-target/assets/697518/060d75e2-b228-499c-a871-edc5928584ba)
 
+### `Close after selection`
+
+Disabling this option will keep the dialog open even after selecting a target.
+
 ### `Post chat message`
 
 Allows configuring if a chat message should be posted when a random target is selected. The message will only be visible to all the GMs. Clicking the message will expand and display the list of candidates for the random selection.
@@ -21,10 +25,6 @@ Allows configuring if a chat message should be posted when a random target is se
 ### `Show chat message to players`
 
 Allows configuring if the chat message should also be shown to the players.
-
-### `Persist selection`
-
-Allows configuring if the pre-selected targets should persist and be automatically selected in subsequent runs.
 
 ### `Avoid selecting the same target`
 
