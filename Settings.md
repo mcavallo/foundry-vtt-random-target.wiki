@@ -1,8 +1,8 @@
 # Settings Page
 
-The module has a settings page that you can use to customize the experience to your liking. You can access the settings page by going to **Game Settings Tab > Configure Settings > Random Target**, or alternatively, you can click the cogwheel icon in the **Chose Random Target** dialog.
+The module has a settings page that you can use to customize the experience to your liking. You can access the settings page by going to **Game Settings Tab > Configure Settings > Random Target**, or alternatively, you can click the three-dot menu and choosing the **Settings** option from the dropdown.
 
-![settings-shortcut](https://github.com/mcavallo/foundry-vtt-random-target/assets/697518/d33ddd07-e4e2-4eee-afbb-46dd123db255)
+![settings-page](https://github.com/user-attachments/assets/219e5b11-6552-460f-b9a4-e3fa0ba0b510)
 
 # Available Settings
 
@@ -10,7 +10,7 @@ The module has a settings page that you can use to customize the experience to y
 
 Allows configuring the available target categories based on the system's actor `type` and `disposition`.
 
-![categories](https://github.com/mcavallo/foundry-vtt-random-target/assets/697518/060d75e2-b228-499c-a871-edc5928584ba)
+![categories](https://github.com/user-attachments/assets/8a850088-b995-4b23-a31a-bbe6af0e04c4)
 
 ### `Close after selection`
 
