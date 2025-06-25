@@ -12,12 +12,13 @@ Allows you to manage the available category filters and customize the order in w
 
 ![Categories Management](https://github.com/user-attachments/assets/97934532-f3a3-46fe-b04d-b6bf9342ef60)
 
-
-### `Close after selection` (default: ****ON****)
+### `Close after selection`
 
 Allows you to set whether the target selection window should automatically close after a target is chosen.
 
-### `Chat notifications` (default: ****Disabled****)
+**Detault: `ON`**
+
+### `Chat notifications`
 
 Allows you to set whether a chat message is sent when a random target is chosen and to set the desired privacy level.
 
@@ -26,16 +27,22 @@ The available options are:
 - ****GM only:**** Chat messages will be sent and will only be visible to the GM.
 - ****Public:**** Chat messages will be sent and visible to everyone.
 
+**Default: `Disabled`**
+
 ![rt_messages](https://github.com/user-attachments/assets/1b11c71a-c945-4263-b3f3-f5ec99e523ee)
 
-### `Avoid selecting the same target` (default: ****OFF****)
+### `Avoid selecting the same target`
 
 Allows you to set whether the same target should be prevented from being selected twice in a row.
 
-### `Preferred target image` (default: ****Token image****)
+**Default: `OFF`**
+
+### `Preferred target image`
 
 Allows you to set the preferred image to display in the list of targets.
 
 The available options are:
 - ****Token image****
 - ****Actor image****
+
+**Default: `Token image`**
