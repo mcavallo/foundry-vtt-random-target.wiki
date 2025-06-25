@@ -2,34 +2,40 @@
 
 The module has a settings page that you can use to customize the experience to your liking. You can access the settings page by going to **Game Settings Tab > Configure Settings > Random Target**, or alternatively, you can click the three-dot menu and choosing the **Settings** option from the dropdown.
 
-![settings-page](https://github.com/user-attachments/assets/219e5b11-6552-460f-b9a4-e3fa0ba0b510)
+![Settings Menu](https://github.com/user-attachments/assets/3aaa9b14-7764-46a7-8ba4-0c8f61e1331e)
 
 # Available Settings
 
 ### `Categories`
 
-Allows configuring the available target categories based on the system's actor `type` and `disposition`.
+Allows you to manage the available category filters and customize the order in which they appear. Categories are dynamically generated based on your system’s token ****dispositions**** or ****actor types****. They can be enabled, disabled and reordered to match your gameplay and style.
 
-![categories](https://github.com/user-attachments/assets/8a850088-b995-4b23-a31a-bbe6af0e04c4)
+![Categories Management](https://github.com/user-attachments/assets/97934532-f3a3-46fe-b04d-b6bf9342ef60)
 
-### `Close after selection`
 
-Disabling this option will keep the dialog open even after selecting a target.
+### `Close after selection` (default: ****ON****)
 
-### `Post chat message`
+Allows you to set whether the target selection window should automatically close after a target is chosen.
 
-Allows configuring if a chat message should be posted when a random target is selected. The message will only be visible to all the GMs. Clicking the message will expand and display the list of candidates for the random selection.
+### `Chat notifications` (default: ****Disabled****)
 
-![chat-message](https://github.com/user-attachments/assets/1ef0582e-3bee-4d50-b2a1-581e78a7721b)
+Allows you to set whether a chat message is sent when a random target is chosen and to set the desired privacy level.
 
-### `Show chat message to players`
+The available options are:
+- ****Disabled:**** No messages will be sent.
+- ****GM only:**** Chat messages will be sent and will only be visible to the GM.
+- ****Public:**** Chat messages will be sent and visible to everyone.
 
-Allows configuring if the chat message should also be shown to the players.
+![rt_messages](https://github.com/user-attachments/assets/1b11c71a-c945-4263-b3f3-f5ec99e523ee)
 
-### `Avoid selecting the same target`
+### `Avoid selecting the same target` (default: ****OFF****)
 
-Allows configuring if the selection of the same target twice in a row should be prevented.
+Allows you to set whether the same target should be prevented from being selected twice in a row.
 
-### `Preferred target image`
+### `Preferred target image` (default: ****Token image****)
 
-Allows specifying the preferred image to be displayed in the list of targets. This can be either the ****Token image**** or the ****Actor image****.
+Allows you to set the preferred image to display in the list of targets.
+
+The available options are:
+- ****Token image****
+- ****Actor image****
