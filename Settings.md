@@ -37,6 +37,12 @@ Allows you to set whether the same target should be prevented from being selecte
 
 **Default: `OFF`**
 
+### `Pan to target`
+
+Allows you to set whether the canvas should automatically pan to the selected target.
+
+**Default: `ON`**
+
 ### `Preferred target image`
 
 Allows you to set the preferred image to display in the list of targets.
